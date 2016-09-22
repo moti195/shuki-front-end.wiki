@@ -1,0 +1,1 @@
+The windows client for git is GIT Bash

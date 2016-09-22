@@ -25,3 +25,5 @@ git config user.email foobar@gmail.com
 ```
 
 `git remote add <remote-repo-name(origin)> <remote-repo-url>` => add a remote repository. (github / bitbucket etc...)
+
+`git pull origin master` && `git push origin master` => pull or push the current branch to the master

@@ -1,1 +1,1 @@
-html -> Complete Html template
+`html` -> Complete Html template

@@ -12,6 +12,11 @@ Save a current state to the git history.
 $ git commit -m "<your-message>"
 ```
 
+`git log` => show a log of all the commit you did **on the current branch**
+
+## `git checkout` 
+Return to a specified state.
+
 ### Config you username and email
 ```
 git config user.name "fooBar"

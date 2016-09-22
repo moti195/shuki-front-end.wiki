@@ -1,6 +1,6 @@
 # Components
 
-
+```
 body
   |___ Header
   |       |____Logo
@@ -22,3 +22,4 @@ body
   |       |___ContactForm
   |___Footer
          |___InfoBlock
+```

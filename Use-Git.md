@@ -23,3 +23,5 @@ git config user.name "fooBar"
 git config user.email foobar@gmail.com
 
 ```
+
+`git remote add <remote-repo-name(origin)> <remote-repo-url>` => add a remote repository. (github / bitbucket etc...)

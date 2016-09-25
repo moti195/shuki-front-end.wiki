@@ -6,6 +6,7 @@ Here you can find guides on how to set up the environment necessary to run this 
 # [TOC]():
 * [Site Dependencieds](https://github.com/moti195/shuki-front-end/wiki/Home#Site-Dependencies).
 * [Install Instructions](https://github.com/moti195/shuki-front-end/wiki/Home#Install-Instructions)
+* [Run The Site](https://github.com/moti195/shuki-front-end/wiki/Home#Run-The-Site)
 * [Use Git](https://github.com/moti195/shuki-front-end/wiki/Use-Git)
 * [Use Emmet](https://github.com/moti195/shuki-front-end/wiki/Emmet)
 * [Site layout](https://github.com/moti195/shuki-front-end/wiki/Site-Layout)
@@ -23,6 +24,6 @@ Here you can find guides on how to set up the environment necessary to run this 
 
 * In git bash run `npm install`
 
-# Run the site
+# <a name="Run-The-Site" href="#Run-The-Site">Run the site</a>
 
 * In git bash run the command `gulp`

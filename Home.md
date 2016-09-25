@@ -11,6 +11,17 @@ Here you can find guides on how to set up the environment necessary to run this 
 
 
 # <a name="Site-Dependencies" href="#Site-Dependencies">Site Dependencies</a>
-* Node.JS V6.6.0^
-* gulp 3.9
-* git
+* Git install from [here](https://git-scm.com/download/win)
+
+* Node.JS v6.6.0^ install from [here](https://nodejs.org/en/)
+
+* Install global dependencies. After installing node run this command from git bash: `npm run install-global-dependencies`.
+
+
+# Install Instructions.
+
+* In git bash run `npm install`
+
+# Run the site
+
+* In git bash run the command `gulp`

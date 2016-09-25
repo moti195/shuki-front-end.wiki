@@ -10,7 +10,7 @@ Here you can find guides on how to set up the environment necessary to run this 
 * [Site layout](https://github.com/moti195/shuki-front-end/wiki/Site-Layout)
 
 
-# Site Dependencies[Site Dependencies](https://github.com/moti195/shuki-front-end/wiki/Home#Site-Dependencies)
+# [Site Dependencies](https://github.com/moti195/shuki-front-end/wiki/Home#Site-Dependencies)
 * Node.JS V6.6.0^
 * gulp 3.9
 * git
